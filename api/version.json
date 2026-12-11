@@ -1,10 +1,10 @@
 {
-  "version": "2.10.0",
-  "release_date": "2026-11-02",
-  "title": "SmartSubs Pro v2.10.0",
-  "notes": "Edit your captions before they go on the timeline: remove and restore them, add new ones (at the playhead or in a pause), split and merge them, and find and replace a word in every caption. Captions now stay inside the frame automatically: long ones go on balanced lines with a margin from the edges, and continue in the next caption if they still don't fit. You choose the number of lines and the margin in Timing & Hooks. Export SRT, VTT or text at any time, and see where the files are saved with a button to open the folder. New font search: type and pick from the list. The live preview in Resolve is much faster, and closing the SmartSubs window now removes it automatically. The letter spacing setting now works (it had no effect before).",
-  "download_url": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.0/SmartSubs-Pro-Windows-v2.10.0.zip",
-  "download_url_win": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.0/SmartSubs-Pro-Windows-v2.10.0.zip",
-  "download_url_mac_arm64": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.0/SmartSubs-Pro-macOS-arm64-v2.10.0.zip",
-  "download_url_mac_x64": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.0/SmartSubs-Pro-macOS-x64-v2.10.0.zip"
+  "version": "2.10.1",
+  "release_date": "2026-12-11",
+  "title": "SmartSubs Pro v2.10.1",
+  "notes": "SmartSubs Pro is now free. There is no license key, no activation and no device limit any more: install it on every computer you use, and all future updates are free too. Why: Lemon Squeezy, the store that sold SmartSubs Pro and checked its licenses, is closing on March 31, 2027, so instead of moving everyone to a new license system we removed the license completely. If you bought SmartSubs Pro, please install this version: older versions check the license with Lemon Squeezy and will stop working after it closes. We will also refund your purchase and will write to you by email about it. Install it over your current version: your settings, presets and transcriptions are kept. The plugin no longer contacts Lemon Squeezy and deletes the license file that older versions stored on your computer.",
+  "download_url": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.1/SmartSubs-Pro-Windows-v2.10.1.zip",
+  "download_url_win": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.1/SmartSubs-Pro-Windows-v2.10.1.zip",
+  "download_url_mac_arm64": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.1/SmartSubs-Pro-macOS-arm64-v2.10.1.zip",
+  "download_url_mac_x64": "https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/v2.10.1/SmartSubs-Pro-macOS-x64-v2.10.1.zip"
 }
