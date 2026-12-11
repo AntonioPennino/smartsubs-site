@@ -76,11 +76,18 @@ if (heroVideo && window.matchMedia && window.matchMedia('(prefers-reduced-motion
 
 // ─── Latest version (read from version.json, so it is always current) ──────
 var versionEls = document.querySelectorAll('[data-version]');
-if (versionEls.length && window.fetch) {
+var downloadEls = document.querySelectorAll('[data-dl]');
+var RELEASE_PREFIX = 'https://github.com/AntonioPennino/SmartSubs-Releases/releases/download/';
+if ((versionEls.length || downloadEls.length) && window.fetch) {
     fetch('/version.json', { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (v) {
             if (!v || !/^\d+\.\d+\.\d+$/.test(v.version) || !/^\d{4}-\d{2}-\d{2}$/.test(v.release_date)) return;
+            // Download buttons: point to the latest release zip, only if it is an official release URL.
+            downloadEls.forEach(function (a) {
+                var url = v['download_url_' + a.getAttribute('data-dl')];
+                if (typeof url === 'string' && url.indexOf(RELEASE_PREFIX) === 0 && url.indexOf('..') === -1) a.href = url;
+            });
             var date = new Date(v.release_date + 'T12:00:00Z').toLocaleDateString('en-GB',
                 { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
             versionEls.forEach(function (el) {

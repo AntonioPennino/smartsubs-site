@@ -26,7 +26,6 @@
     <!-- Document Layout Stylesheet -->
     <link rel="stylesheet" href="assets/css/terms.css?v=1.4">
     <!-- Umami: privacy-friendly, cookieless analytics (Umami Cloud, GDPR-compliant) -->
-    <script src="/assets/js/checkout.js?v=2" defer></script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="ea0b081b-f6ec-41f0-9c6b-7089dd37f3c4"></script>
 </head>
 
@@ -40,7 +39,7 @@
             </a>
             <div class="nav-actions">
                 <a href="index.html" class="nav-back">&larr; Back to site</a>
-                <a href="/#pricing" class="btn btn-primary btn-sm">Sales paused</a>
+                <a href="/#download" class="btn btn-primary btn-sm">Download free</a>
             </div>
         </div>
     </nav>
@@ -53,14 +52,14 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                         d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
-                Last updated: October 24, 2026 &middot; Version 1.9
+                Last updated: December 11, 2026 &middot; Version 2.0
             </span>
             <h1>
                 Privacy Policy<br>
                 <span class="gradient-text">&amp; Cookies</span>
             </h1>
             <p>
-                This Privacy Policy explains how personal data is processed when you visit our website, use the SmartSubs Pro software, or make a purchase.
+                This Privacy Policy explains how personal data is processed when you visit our website, use the SmartSubs Pro software, or made a purchase before SmartSubs Pro became free.
             </p>
             <div class="info-box tip">
                 <strong>Privacy-First:</strong> The primary function of SmartSubs Pro (transcribing audio) happens entirely offline on your local computer. We never receive your audio or video files, and we run no servers that process them.
@@ -100,7 +99,7 @@
                     <p class="section-number">Section 1</p>
                     <h2 class="section-title">Data Controller</h2>
                     <p>
-                        The entity responsible for processing your personal data on this website and in relation to the licensing of the Software is:
+                        The entity responsible for processing your personal data on this website and in relation to the Software is:
                     </p>
                     <div class="contact-card">
                         <p><strong>Antonio Pennino</strong></p>
@@ -146,30 +145,31 @@
                     <p class="section-number">Section 4</p>
                     <h2 class="section-title">Software Network Connections</h2>
                     <p>
-                        Apart from the optional Gemini feature (Section 3), the Software connects to the internet only for licensing and update checks. No audio, video, transcripts or project files are included in these connections.
+                        Apart from the optional Gemini features (Section 3), the Software connects to the internet only to check for updates and, the first time you use a speech-recognition model, to download it. No audio, video, transcripts or project files are included in these connections, and since version 2.10.1 no license key or device information is sent anywhere.
                     </p>
                     <ul>
-                        <li><strong>License activation and validation (Lemon Squeezy, USA):</strong> When you activate, the Software sends your license key and a device label to the Lemon Squeezy License API (api.lemonsqueezy.com). The device label is made of your operating system, your computer's name (hostname) and a 4-character code derived from your network adapter, so you can recognise your activations; if your computer's name contains your own name, you can rename the computer before activating. While you use the Software it re-validates the license online at most once every 12 hours (license key and activation ID) and keeps working offline for up to 14 days between checks. Deactivating a computer sends the license key and activation ID. Lemon Squeezy's handling of this data is described in its <a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener" class="highlight">Privacy Policy</a>.</li>
-                        <li><strong>Local license file:</strong> To bind the license to your computer, the Software computes a hardware fingerprint and stores it, together with the license key, activation ID and last validation time, only in a file on your computer. The fingerprint is never transmitted.</li>
-                        <li><strong>Update check:</strong> Each time the Software's interface opens, and when you press "Check for updates", it downloads a public version file from smartsubspro.com and, if that is unavailable, from GitHub (raw.githubusercontent.com). No license key or personal data is sent; as with any web request, these servers receive your IP address and the Software version.</li>
+                        <li><strong>Update check:</strong> each time the Software's interface opens, and when you press "Check for updates", it downloads a public version file from smartsubspro.com and, if that is unavailable, from GitHub (raw.githubusercontent.com). When you choose to update, the Software opens the download link in your browser, and the file is downloaded from the SmartSubs-Releases page on GitHub. No personal data is sent; as with any web request, these servers receive your IP address and the Software version.</li>
+                        <li><strong>Speech-recognition model:</strong> the first time you use a model size, the Software downloads the OpenAI Whisper model file from OpenAI's public download server (openaipublic.azureedge.net) and keeps it on your computer. The request goes directly from your computer to that server, not through us; like any web request, it reveals your IP address.</li>
+                        <li><strong>No license check any more:</strong> since version 2.10.1 SmartSubs Pro is free and the Software no longer contacts Lemon Squeezy. It also deletes, on your computer, the license file that older versions stored (license key, activation ID and hardware fingerprint).</li>
+                        <li><strong>Older versions (before 2.10.1):</strong> they activated and periodically validated the license with the Lemon Squeezy License API (api.lemonsqueezy.com), sending the license key, the activation ID and a device label made of your operating system, your computer's name and a 4-character code derived from your network adapter. If you still use one of those versions, please install 2.10.1 or later.</li>
                     </ul>
                 </section>
 
                 <!-- 4 Payments -->
                 <section class="terms-section" id="checkout">
                     <p class="section-number">Section 5</p>
-                    <h2 class="section-title">Payment Processing (Lemon Squeezy)</h2>
+                    <h2 class="section-title">Past Purchases (Lemon Squeezy)</h2>
                     <p>
-                        Our checkout transactions are handled securely by <strong>Lemon Squeezy</strong> (sold through Link, LLC, formerly Lemon Squeezy LLC), acting as Merchant of Record.
+                        Since version 2.10.1 (11 December 2026) SmartSubs Pro is free and nothing is sold. Until then, licenses were sold through <strong>Lemon Squeezy</strong> (sold through Link, LLC, formerly Lemon Squeezy LLC), acting as Merchant of Record: the purchase contract was concluded with Lemon Squeezy, which collected the data needed for the sale, including your name, email address, billing address and payment details.
                     </p>
                     <p>
-                        When you purchase a license, you enter into a contract directly with Lemon Squeezy. Lemon Squeezy collects personal information necessary to complete the sale, including your name, email address, physical billing address, and credit card or payment details.
+                        <strong>Refunds of past purchases:</strong> we will refund past purchases. To do so we use your name, email address and order details as they appear in our Lemon Squeezy account, and refunds are processed through Lemon Squeezy. The legal basis is our contract with you (Art. 6(1)(b) GDPR) and our legal obligations (Art. 6(1)(c) GDPR).
                     </p>
                     <p>
                         Lemon Squeezy is the independent Data Controller for this transaction data and processes it under their own privacy guidelines. For details on how Lemon Squeezy stores and protects your financial and personal info, please review the <a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener" class="highlight">Lemon Squeezy Privacy Policy</a>.
                     </p>
                     <p>
-                        <strong>Emails to customers:</strong> If you buy SmartSubs Pro, we may email you about updates, new versions and related products similar to the one you bought, as permitted by Art. 130(4) of the Italian Privacy Code (Legislative Decree 196/2003). You can object at any time, free of charge, using the unsubscribe link in every email or by writing to us. We do not use these emails to track whether you open them.
+                        <strong>Emails to customers:</strong> If you bought SmartSubs Pro, we may also email you about updates, new versions and related products similar to the one you bought, as permitted by Art. 130(4) of the Italian Privacy Code (Legislative Decree 196/2003). You can object at any time, free of charge, using the unsubscribe link in every email or by writing to us. We do not use these emails to track whether you open them.
                     </p>
                     <p id="withdrawals">
                         <strong>Withdrawal requests:</strong> If you withdraw from your purchase using the form at <a href="withdraw.html" class="highlight">smartsubspro.com/withdraw.html</a>, we process the name, email address, order number and purchase date you enter, together with the date and time of your request, to handle the withdrawal and the refund and to be able to prove that we did so. The legal basis is compliance with a legal obligation (Art. 6(1)(c) GDPR, in connection with Articles 52&ndash;59 and 54-bis of the Italian Consumer Code). The acknowledgement and our copy of the request are sent by email through <strong>Resend</strong> (Plus Five Five, Inc., USA), which acts as our data processor. The form is protected against spam by <strong>Cloudflare Turnstile</strong>, which analyses technical signals from your browser and your IP address for that purpose only. We keep withdrawal records in our email archive for 10 years, the ordinary limitation period under Italian law (Art. 2946 of the Civil Code), and then delete them.
@@ -181,16 +181,13 @@
                     <p class="section-number">Section 6</p>
                     <h2 class="section-title">Review Invitations (Trustpilot)</h2>
                     <p>
-                        A few days after your purchase, Trustpilot sends you one invitation to leave a public review of SmartSubs Pro on <strong>Trustpilot</strong>. To make this possible, the welcome email we send you after your purchase, with links to get started, is also sent as a hidden copy to Trustpilot A/S (Denmark).
+                        Until 11 December 2026, a few days after each purchase Trustpilot sent the customer one invitation to leave a public review of SmartSubs Pro on <strong>Trustpilot</strong>. To make this possible, the welcome email we sent after the purchase was also sent as a hidden copy to Trustpilot A/S (Denmark), with the customer's email address, name and order number. No payment data, audio or video was ever shared with Trustpilot.
                     </p>
-                    <ul>
-                        <li><strong>What is shared:</strong> your email address, your name and your order number. No payment data, no audio and no video is ever shared with Trustpilot.</li>
-                        <li><strong>Why:</strong> to collect genuine feedback from real customers. Our legitimate interest under Article 6(1)(f) GDPR is to improve the Software and to let prospective customers read honest, verified opinions.</li>
-                        <li><strong>Invitations are neutral:</strong> every customer receives the same invitation, automatically. We do not select who is invited, we do not offer any reward in exchange for a review, and we cannot edit or delete the reviews you write.</li>
-                        <li><strong>Opting out:</strong> you can object at any time, without giving a reason: reply to the welcome email or write to us and we will cancel your invitation if it has not been sent yet. You can also ignore the invitation: it is sent only once.</li>
-                    </ul>
                     <p>
-                        For sending the invitation, Trustpilot acts on our behalf. For the reviews you write and your Trustpilot account, Trustpilot is an independent data controller: see the <a href="https://legal.trustpilot.com/end-user-privacy-terms" target="_blank" rel="noopener" class="highlight">Trustpilot Privacy Policy</a>.
+                        Since SmartSubs Pro became free, no purchases are made and no review invitations are sent. The legal basis was our legitimate interest under Article 6(1)(f) GDPR in collecting genuine feedback from real customers. If an invitation for a past purchase has not been sent yet and you would rather not receive it, write to us and we will cancel it.
+                    </p>
+                    <p>
+                        For sending invitations, Trustpilot acted on our behalf. For the reviews you write and your Trustpilot account, Trustpilot is an independent data controller: see the <a href="https://legal.trustpilot.com/end-user-privacy-terms" target="_blank" rel="noopener" class="highlight">Trustpilot Privacy Policy</a>.
                     </p>
                 </section>
 
@@ -211,7 +208,7 @@
                     <p class="section-number">Section 8</p>
                     <h2 class="section-title">Cookie Policy</h2>
                     <p>
-                        Our website uses a minimal number of cookies, primarily to manage the shopping cart and ensure checkout integrity.
+                        Our website uses only a few technical cookies or similar storage, strictly necessary for security.
                     </p>
                     <table class="def-table">
                         <thead>
@@ -222,11 +219,7 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td>Lemon Squeezy</td>
-                                <td>Handles shopping cart states, checkout overlay functions, and transaction security.</td>
-                                <td>Essential / Functional</td>
-                            </tr>
+                            
                             <tr>
                                 <td>Cloudflare</td>
                                 <td>Used for routing security and content delivery load balancing.</td>
@@ -246,13 +239,15 @@
                         which pages are actually useful. Umami does not set cookies, does not store your IP
                         address, and does not track you across other websites. It records only aggregated,
                         anonymous information such as the page visited, the referring site, browser, operating
-                        system, device type, country, and anonymous interaction events (for example, clicks on the
-                        "Get the Plugin" button). Because no cookies are used and no personal profile is
+                        system, device type, country, and anonymous interaction events (for example, clicks on the download buttons). Because no cookies are used and no personal profile is
                         built, this site does not require a cookie consent banner.
                     </p>
                     <div class="info-box tip">
                         <strong>No Marketing Pixels:</strong> We do not deploy advertising trackers, remarketing pixels (e.g. Meta Pixel), or behavioral profiling cookies on our website.
                     </div>
+                    <p id="do-not-track">
+                        <strong>How we respond to Do Not Track:</strong> our website does not track visitors across other websites over time, and does not allow third parties to do so. For this reason it works the same way whether or not your browser sends a Do Not Track or Global Privacy Control signal.
+                    </p>
                 </section>
 
                 <!-- 9 International Data Transfers -->
@@ -263,11 +258,11 @@
                         Some of the service providers described in this policy are based in the United States, so your personal data may be transferred to and processed outside the European Economic Area. Each transfer relies on one of the safeguards provided by Chapter V of the GDPR: the European Commission's adequacy decision for the EU-U.S. Data Privacy Framework (Implementing Decision (EU) 2023/1795, Art. 45 GDPR), where the recipient is certified under it, or the Standard Contractual Clauses approved by the European Commission (Art. 46 GDPR).
                     </p>
                     <ul>
-                        <li><strong>Lemon Squeezy</strong> (Link, LLC, formerly Lemon Squeezy LLC, USA): purchases, which it handles as Merchant of Record under its own privacy policy (Section 5), and license activation and validation (Section 4). Safeguard: Standard Contractual Clauses, as set out in Lemon Squeezy's Data Processing Agreement.</li>
+                        <li><strong>Lemon Squeezy</strong> (Link, LLC, formerly Lemon Squeezy LLC, USA): purchases made until 11 December 2026 and their refunds, which it handles as Merchant of Record under its own privacy policy (Section 5), and, for versions before 2.10.1, license activation and validation (Section 4). Safeguard: Standard Contractual Clauses, as set out in Lemon Squeezy's Data Processing Agreement.</li>
                         <li><strong>Umami Software, Inc.</strong> (USA): anonymous website analytics (Section 8). Safeguard: Standard Contractual Clauses incorporated in Umami's Data Processing Agreement.</li>
                         <li><strong>Cloudflare, Inc.</strong> (USA): website hosting and delivery (Section 7), and the anti-spam check on the withdrawal form (Section 8). Safeguard: certification under the EU-U.S. Data Privacy Framework, with Standard Contractual Clauses as a fallback.</li>
                         <li><strong>Resend</strong> (Plus Five Five, Inc., USA): sending the acknowledgement of withdrawal requests (Section 5). Safeguard: certification under the EU-U.S. Data Privacy Framework, with the Standard Contractual Clauses in Resend's Data Processing Agreement.</li>
-                        <li><strong>GitHub, Inc.</strong> (USA): hosting of the public update file and of update downloads (Section 4). Safeguard: certification under the EU-U.S. Data Privacy Framework.</li>
+                        <li><strong>GitHub, Inc.</strong> (USA): hosting of the public update file and of the Software downloads (Section 4). Safeguard: certification under the EU-U.S. Data Privacy Framework.</li>
                         <li><strong>Google LLC</strong> (USA): only if you turn on an optional Gemini feature with your own API key. The data then goes from your computer to Google under your own agreement with Google (Section 3), not through us. Google is certified under the EU-U.S. Data Privacy Framework.</li>
                     </ul>
                     <p>
@@ -295,7 +290,7 @@
                         To exercise your rights, write to us using the contact details in Section 11. It is free of charge. We answer within one month, which can be extended by two further months for complex requests, in which case we tell you why (Article 12(3) GDPR). We may ask you to confirm your identity, for example by writing from the email address used for your purchase.
                     </p>
                     <p>
-                        <strong>Purchase data:</strong> for receipts, invoices, payment details and other data held by Lemon Squeezy as Merchant of Record, you can also contact Lemon Squeezy directly. <strong>California residents:</strong> we do not sell your personal information or share it for cross-context behavioural advertising.
+                        <strong>Purchase data:</strong> for receipts, invoices, payment details and other data held by Lemon Squeezy as Merchant of Record, you can also contact Lemon Squeezy directly. <strong>California residents:</strong> we do not sell your personal information or share it for cross-context behavioural advertising. <strong>Children:</strong> SmartSubs Pro and this website are not directed to children under 16, and we do not knowingly collect personal data from them; Google requires users of the optional Gemini features to be at least 18.
                     </p>
                 </section>
 
@@ -325,7 +320,7 @@
         <div class="wrap foot">
             <div class="brand" style="opacity:.7"><img src="assets/images/Logo.svg" alt=""><span>SmartSubs<span style="color:var(--brand-orange)"> Pro</span></span></div>
             <p style="margin:0">© 2026 SmartSubs Pro · Built by Antonio Pennino · <a href="terms.html">Terms &amp; Conditions</a> · <a href="privacy.html">Privacy Policy</a> · <a href="eula.html">License (EULA)</a> · <a href="security.html">Security</a> · <a href="withdraw.html"><strong>Withdraw from contract here</strong></a> · Via Padre Pio 86, 82100 Benevento (BN), Italy · P.IVA / VAT IT01896160627 · Not affiliated with Blackmagic Design.</p>
-            <p style="margin:0;color:var(--ink-3)">Payments securely handled by Lemon Squeezy.</p>
+            <p style="margin:0;color:var(--ink-3)">Past purchases were handled by Lemon Squeezy, Merchant of Record.</p>
         </div>
     </footer>
 
